@@ -23,9 +23,9 @@
 Числовые признаки масштабировались с использованием `StandardScaler`.
 
 В рамках пайплайна были обучены 3 модели:
-    - `LogisticRegression`
-    - `RandomForestClassifier`
-    - `XGBClassifier`
+- `LogisticRegression`
+- `RandomForestClassifier`
+- `XGBClassifier`
 
 Для каждой модели был проведен подбор нескольких гиперпараметров с использованием `GridSearchCV`.
 
